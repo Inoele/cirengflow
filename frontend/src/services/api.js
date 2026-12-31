@@ -1,6 +1,5 @@
 
-const API_URL = 'http://localhost:4000/api/v1'
-
+const API_URL = 'https://cirengflow-production.up.railway.app/api/v1'
 export async function apiRequest(endpoint, options = {}) {
   const token = localStorage.getItem('cirengflow_token')
 
